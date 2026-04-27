@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-module-install:perl-module-install:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl-YAML-Tiny"
+    ],
+    "Requires": [
+      "perl",
+      "perl-File-Remove",
+      "perl-YAML-Tiny"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Module-Install@1.21-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2f4008a0a0bbd23785db527526f244f687fa3cf902b7c636aac557bba57e9415",
+  "metadata_format": 2,
+  "package_dir": "perl-Module-Install",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Module-Install.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Module-Install-1.21.tar.gz",
+        "gost12": "68471be651d0f1e88e3174547676c767c141298da0541a7c909ecbeddfd8f195",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Module-Install-1.21.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Module-Install-1.21.tar.gz",
+        "sha256": "fbf91007f30565f3920e106055fd0d4287981d5e7dad8b35323ce4b733f15a7b",
+        "size": 112149,
+        "token": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Module-Install-1.21.tar.gz",
+        "wanted": "Module-Install-1.21.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.21-1",
+    "gost12": "a649f215b6f9fd70c05c7b5341375410f33026eacb705e2d98759072a6d5af62",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Module-Install",
+    "preprocessed_sha256": "c49e0904e20c7eb7cd85cef334102834c7bb4b9abc1dc7182e0d9a7562ed1c9f",
+    "release": "1",
+    "sha256": "9b2a1add98f1055eb7b61103ed23b659a8f10aae9fed33c31b54f73d008b684f",
+    "summary": "Module installer for Perl",
+    "url": "http://search.cpan.org/dist/Module-Install",
+    "version": "1.21"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "search.cpan.org"
+    ]
+  }
+}

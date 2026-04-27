@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Module-Install-1.21.tar.gz",
+      "gost12": "68471be651d0f1e88e3174547676c767c141298da0541a7c909ecbeddfd8f195",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Module-Install-1.21.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Module-Install-1.21.tar.gz",
+      "sha256": "fbf91007f30565f3920e106055fd0d4287981d5e7dad8b35323ce4b733f15a7b",
+      "size": 112149,
+      "token": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Module-Install-1.21.tar.gz",
+      "wanted": "Module-Install-1.21.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Module-Install",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.21-1",
+    "name": "perl-Module-Install",
+    "release": "1",
+    "version": "1.21"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Module-Install.spec",
+    "gost12": "a649f215b6f9fd70c05c7b5341375410f33026eacb705e2d98759072a6d5af62",
+    "preprocessed_sha256": "c49e0904e20c7eb7cd85cef334102834c7bb4b9abc1dc7182e0d9a7562ed1c9f",
+    "sha256": "9b2a1add98f1055eb7b61103ed23b659a8f10aae9fed33c31b54f73d008b684f"
+  }
+}

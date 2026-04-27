@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://search.cpan.org/dist/Module-Install"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Install",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Install"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.21-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9b2a1add98f1055eb7b61103ed23b659a8f10aae9fed33c31b54f73d008b684f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2f4008a0a0bbd23785db527526f244f687fa3cf902b7c636aac557bba57e9415"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Install@1.21-1",
+      "type": "library",
+      "version": "1.21-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fbf91007f30565f3920e106055fd0d4287981d5e7dad8b35323ce4b733f15a7b"
+        }
+      ],
+      "name": "Module-Install-1.21.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Module-Install-1.21.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Install-1.21.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://search.cpan.org/dist/Module-Install"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Install",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Install"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.21-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9b2a1add98f1055eb7b61103ed23b659a8f10aae9fed33c31b54f73d008b684f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2f4008a0a0bbd23785db527526f244f687fa3cf902b7c636aac557bba57e9415"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Install@1.21-1",
+      "type": "library",
+      "version": "1.21-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
